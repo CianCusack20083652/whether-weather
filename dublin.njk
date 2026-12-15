@@ -1,0 +1,59 @@
+---
+layout: layout.njk
+title: Today
+weatherTitle: Dublin
+weatherImage: https://images.unsplash.com/photo-1788108621597-1b88834d2adb?q=80&w=1674&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
+weatherDescription: 11°C
+weatherWind: 9km/h
+weatherPath: /dublin
+---
+{% include "weather-card-component.njk" %}
+
+<div class="column is-8">
+  <table class="table is-fullwidth">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Max Temperature</th>
+        <th>Max Wind</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>7°C</td>
+        <td>15km/h</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>13°C</td>
+        <td>9km/h</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>9°C</td>
+        <td>23km/h</td>
+      </tr>
+            <tr>
+        <td>Thursday</td>
+        <td>15°C</td>
+        <td>12km/h</td>
+      </tr>
+            <tr>
+        <td>Friday</td>
+        <td>11°C</td>
+        <td>22km/h</td>
+      </tr>
+            <tr>
+        <td>Saturday</td>
+        <td>8°C</td>
+        <td>18km/h</td>
+      </tr>
+            <tr>
+        <td>Sunday</td>
+        <td>14°C</td>
+        <td>17km/h</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,31 @@
+<div class="column is-4">
+  <section class="card has-text-centered">
+    <header class="card-header">
+      <p class="card-header-title is-size-4 is-centered">
+        {{weatherTitle}}
+      </p>
+    </header>
+    <div class="card-image">
+      <figure class="image">
+        <a href="{{weatherPath}}"> <img src="{{weatherImage}}">
+        </a>
+      </figure>
+    </div>
+    <footer>
+<nav class="level">
+<div class="level-item has-text-centered is-8">
+    <div>
+      <p class="heading">Current Temp</p>
+      <p class="title">{{weatherDescription}}</p>
+    </div>
+</div>
+  <div class="level-item has-text-centered is-8">
+    <div>
+      <p class="heading">Current Wind</p>
+      <p class="title">{{weatherWind}}</p>
+    </div>
+  </div>
+</nav>
+    </footer>
+  </section>
+</div>

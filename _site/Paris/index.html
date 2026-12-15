@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html class="has-background-info" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>(Whether) Weather</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/images/favicon.png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css"
+    />
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Get all "navbar-burger" elements
+        const $navbarBurgers = Array.prototype.slice.call(
+          document.querySelectorAll(".navbar-burger"),
+          0
+        )
+
+        // Add a click event on each of them
+        $navbarBurgers.forEach((el) => {
+          el.addEventListener("click", () => {
+            // Get the target from the "data-target" attribute
+            const target = el.dataset.target
+            const $target = document.getElementById(target)
+
+            // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+            el.classList.toggle("is-active")
+            $target.classList.toggle("is-active")
+          })
+        })
+      })
+    </script>
+   <link rel="stylesheet" href="/css/main-min.css">
+  </head>
+
+  <body>
+      <nav class="navbar has-background-info has-text-black">
+    <div class="navbar-brand has-text-white">
+      <a class="navbar-item has-background-info" href="/">
+        <img src="/images/logo.png" alt="Logo" />
+      </a>
+     
+      <span class="navbar-burger has-background-info has-text-white" data-target="navbarMenu" class="navbarMenu has-background-info" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </span>
+    </div>
+    <div id="navbarMenu" class="navbar-menu" class="has-background-info has-text-black">
+      <div class="navbar-end is-white has-background-info">
+        <a href="/" class="navbar-item has-background-info has-text-black">
+          Dashboard
+        </a>
+      </div>
+    </div>
+  </nav>
+    <main class="columns is-multiline box has-background-black is-vcentered">
+        <header class="column is-12 has-text-centered has-text-white">
+    <p id="page-heading" class="is-size-1">Today</p>
+</div>
+  </header> 
+      
+<div class="column is-4">
+  <section class="card has-text-centered">
+    <header class="card-header">
+      <p class="card-header-title is-size-4 is-centered">
+        Paris
+      </p>
+    </header>
+    <div class="card-image">
+      <figure class="image">
+        <a href="/paris"> <img src="https://images.unsplash.com/photo-1550340499-a6c60fc8287c?q=80&amp;w=2070&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D">
+        </a>
+      </figure>
+    </div>
+    <footer>
+<nav class="level">
+<div class="level-item has-text-centered is-8">
+    <div>
+      <p class="heading">Current Temp</p>
+      <p class="title">12°C</p>
+    </div>
+</div>
+  <div class="level-item has-text-centered is-8">
+    <div>
+      <p class="heading">Current Wind</p>
+      <p class="title">15km/h</p>
+    </div>
+  </div>
+</nav>
+    </footer>
+  </section>
+</div>
+
+<div class="column is-8">
+  <table class="table is-fullwidth">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Max Temperature</th>
+        <th>Max Wind</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>8°C</td>
+        <td>7km/h</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>10°C</td>
+        <td>11km/h</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>11°C</td>
+        <td>16km/h</td>
+      </tr>
+            <tr>
+        <td>Thursday</td>
+        <td>12°C</td>
+        <td>20km/h</td>
+      </tr>
+            <tr>
+        <td>Friday</td>
+        <td>13°C</td>
+        <td>25km/h</td>
+      </tr>
+            <tr>
+        <td>Saturday</td>
+        <td>14°C</td>
+        <td>29km/h</td>
+      </tr>
+            <tr>
+        <td>Sunday</td>
+        <td>16°C</td>
+        <td>36km/h</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+    </main>
+      <footer class="footer has-background-black has-text-grey-lighter">
+    <div class="container">
+      <div class="content has-text-centered">
+        <p>
+          <img class="image is-180x180 is-inline" src="/images/logo.png" alt="(Whether) Weather">
+        </p>
+      </div>
+    </div>
+  </footer>
+  </body>
+</html>

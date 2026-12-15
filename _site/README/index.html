@@ -1,0 +1,170 @@
+<h1>(Whether) Weather</h1>
+<p>A weather update web application built with HTML, CSS (Bulma framework), and JavaScript. The project uses <a href="https://www.11ty.dev/">Eleventy (11ty)</a> as a static site generator to build and deploy the site.</p>
+<h2>Project Overview</h2>
+<p>(Whether) Weather is a weather update web application that displays temperature and wind statistics for world cities. The project features a sleak design with a contrasting theme and weather updates in a card-based layout.</p>
+<h2>Features</h2>
+<ul>
+<li><strong>Responsive Navigation</strong>: Mobile-friendly navbar with hamburger menu</li>
+<li><strong>City Cards</strong>: City representation with images and statistics</li>
+<li><strong>Contrasting Theme</strong>: Black, White and Blue color scheme</li>
+<li><strong>Interactive UI</strong>: Select your preferred cities</li>
+<li><strong>Bulma Framework</strong>: Utilizing Bulma CSS for consistent, responsive design</li>
+</ul>
+<h2>Tech Stack</h2>
+<ul>
+<li><strong>Eleventy (11ty)</strong>: Static site generator for building the site</li>
+<li><strong>HTML5</strong>: Semantic markup</li>
+<li><strong>CSS</strong>: <a href="https://bulma.io/">Bulma CSS Framework</a> v1.0.2 (via CDN)</li>
+<li><strong>JavaScript</strong>: Vanilla JS for interactive components</li>
+<li><strong>Images</strong>: Unsplash for placeholder images</li>
+</ul>
+<h2>Project Structure</h2>
+<pre><code class="language-bash">whether-weather-repo-html/
+├── .eleventy.js            # Eleventy configuration
+├── index.html              # Main application page (source)
+├── README.md               # Project documentation
+├── _site/                  # Generated output (build directory)
+│   ├── index.html          # Built HTML file
+│   ├── images/             # Copied image assets
+│   ├── js/                 # Copied JavaScript files
+│   └── README/
+│       └── index.html
+├── images/                 # Image assets (source)
+│   ├── favicon.png
+│   ├── logo-with-name.png
+│   └── logo-white.png
+└── js/                     # JavaScript files (source)
+    └── bulma.js           # Bulma interactive components
+</code></pre>
+<h2>Getting Started</h2>
+<h3>Prerequisites</h3>
+<ul>
+<li><strong>Node.js</strong> (v22 or higher) and npm</li>
+<li>A modern web browser (Chrome, Firefox, Safari, Edge)</li>
+</ul>
+<h3>Installation</h3>
+<ol>
+<li><strong>Clone the repository</strong></li>
+</ol>
+<pre><code class="language-bash">git git@github.com:CianCusack20083652/whether-weather.git
+cd whether-weather-repo
+</code></pre>
+<ol start="2">
+<li><strong>Install dependencies</strong></li>
+</ol>
+<p>Ensure eleventy is installed if you want to use it globally</p>
+<ol start="3">
+<li><strong>Run the development server</strong></li>
+</ol>
+<p>If you have eleventy installed</p>
+<pre><code class="language-bash">eleventy --serve
+</code></pre>
+<p>You could also use npx.</p>
+<pre><code class="language-bash">npx @11ty/eleventy --serve
+</code></pre>
+<ol start="4">
+<li>
+<p><strong>Access the application</strong></p>
+<p>Navigate to <code>http://localhost:8080</code> in your browser (Eleventy's default port)</p>
+<p>The development server will:</p>
+<ul>
+<li>Watch for file changes</li>
+<li>Automatically rebuild the site</li>
+<li>Live reload the browser</li>
+</ul>
+</li>
+</ol>
+<h2>Development</h2>
+<h3>Eleventy Configuration</h3>
+<p>The <code>.eleventy.js</code> file configures how Eleventy processes your site:</p>
+<pre><code class="language-javascript">module.exports = function(eleventyConfig) {
+  eleventyConfig.addPassthroughCopy(&quot;css&quot;);
+  eleventyConfig.addPassthroughCopy(&quot;js&quot;);
+  eleventyConfig.addPassthroughCopy(&quot;images&quot;);
+};
+</code></pre>
+<p>This configuration ensures that CSS, JavaScript, and images are copied directly to the <code>_site/</code> output directory without processing.</p>
+<h3>Making Changes</h3>
+<ol>
+<li><strong>Edit source files</strong> - Make changes to <code>index.html</code>, <code>js/</code>, <code>images/</code>, etc.</li>
+<li><strong>Eleventy watches and rebuilds</strong> - If the dev server is running, changes are detected automatically</li>
+<li><strong>View changes</strong> - Browser automatically reloads with updates</li>
+<li><strong>Built files</strong> - Generated output appears in <code>_site/</code> directory</li>
+</ol>
+<p><strong>Note:</strong> Never edit files directly in the <code>_site/</code> directory - they will be overwritten on the next build.</p>
+<h3>Available Commands</h3>
+<pre><code class="language-bash"># Build the site once
+npx @11ty/eleventy
+
+# Build and serve with live reload
+npx @11ty/eleventy --serve
+
+# Build with detailed output for debugging
+npx @11ty/eleventy --quiet=false
+</code></pre>
+<h3>Browser Compatibility</h3>
+<ul>
+<li>Modern browsers (ES6+ support)</li>
+<li>Responsive design for mobile, tablet, and desktop</li>
+</ul>
+<h2>Build/Deployment</h2>
+<h3>Building for Production</h3>
+<pre><code class="language-bash">npx @11ty/eleventy
+</code></pre>
+<p>This generates the production-ready site in the <code>_site/</code> directory.</p>
+<h3>Deployment Options</h3>
+<p><strong>Netlify</strong> (Recommended)</p>
+<ol>
+<li>Connect your GitHub repository</li>
+<li>Build command: <code>npx @11ty/eleventy</code></li>
+<li>Publish directory: <code>_site</code></li>
+<li>Automatic deployments on every push</li>
+</ol>
+<p><strong>Vercel</strong></p>
+<ol>
+<li>Import your GitHub repository</li>
+<li>Vercel auto-detects Eleventy</li>
+<li>Deploy with zero configuration</li>
+</ol>
+<p><strong>GitHub Pages</strong></p>
+<pre><code class="language-bash"># Build the site
+npx @11ty/eleventy
+
+# Deploy _site directory to gh-pages branch
+npx gh-pages -d _site
+</code></pre>
+<p><strong>Manual Deployment</strong></p>
+<ul>
+<li>Build the site with <code>npx @11ty/eleventy</code></li>
+<li>Upload the contents of <code>_site/</code> to your web server</li>
+</ul>
+<h3>Environment-Specific Builds</h3>
+<p>You can customize Eleventy behavior based on environment:</p>
+<pre><code class="language-javascript">// .eleventy.js
+module.exports = function(eleventyConfig) {
+  const isProduction = process.env.NODE_ENV === 'production';
+  
+  // Add environment-specific configuration
+};
+</code></pre>
+<h2>Contributing</h2>
+<ol>
+<li>Fork the repository</li>
+<li>Create a feature branch (<code>git checkout -b feature/amazing-feature</code>)</li>
+<li>Commit your changes (<code>git commit -m 'Add some amazing feature'</code>)</li>
+<li>Push to the branch (<code>git push origin feature/amazing-feature</code>)</li>
+<li>Open a Pull Request</li>
+</ol>
+<h2>License</h2>
+<p>This project is open source and available for educational purposes.</p>
+<h2>Authors</h2>
+<ul>
+<li><strong>ciancusack20083652</strong> - Initial work</li>
+</ul>
+<h2>Acknowledgments</h2>
+<ul>
+<li><a href="https://www.11ty.dev/">Eleventy</a> for the fast and flexible static site generator</li>
+<li><a href="https://bulma.io/">Bulma CSS Framework</a> for the responsive design system</li>
+<li><a href="https://unsplash.com/">Unsplash</a> for placeholder images</li>
+<li>Inspired by Spotify's design language</li>
+</ul>
